@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Letter Heist — change one letter, steal the word</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header>
+    <div class="brand"><span class="vault" aria-hidden="true">◉</span>
+      <div><h1>ONE LETTER HEIST</h1><p>Change exactly <b>one letter</b> per move. Steal the target word.</p></div>
+    </div>
+    <div class="hud" aria-label="Score board">
+      <div><span>TIME</span><strong id="time">3:00</strong></div>
+      <div><span>SCORE</span><strong id="score">0</strong></div>
+      <div><span>COMBO</span><strong id="combo">×1</strong></div>
+      <div><span>MOVES</span><strong id="moves">0</strong></div>
+    </div>
+  </header>
+
+  <section id="board">
+    <div class="route-head">
+      <div><span class="label">START</span><div id="startWord" class="tiles small"></div></div>
+      <div class="arrow" aria-hidden="true">➜</div>
+      <div><span class="label gold">TARGET — STEAL THIS WORD</span><div id="targetWord" class="tiles small gold"></div></div>
+      <div class="par" id="par"></div>
+    </div>
+
+    <div id="ladder" aria-label="Your word ladder"></div>
+
+    <form id="moveForm" autocomplete="off">
+      <label for="guess">Next word — one letter different from <b id="currentName"></b></label>
+      <div class="guess-row">
+        <input id="guess" maxlength="5" spellcheck="false" aria-describedby="feedback" placeholder="TYPE A WORD">
+        <button type="submit" id="stealBtn">STEAL IT →</button>
+      </div>
+      <p id="feedback" role="status" aria-live="polite">Pick a heist below, then type your first move.</p>
+    </form>
+
+    <div class="controls">
+      <button id="dailyBtn" type="button">★ Daily Heist</button>
+      <button id="quickBtn" type="button">↻ Quick Heist</button>
+      <button id="hintBtn" type="button">💡 Hint (−15s)</button>
+      <button id="undoBtn" type="button">↩ Undo</button>
+      <button id="soundBtn" type="button" aria-pressed="true">♪ Sound on</button>
+    </div>
+  </section>
+
+  <aside id="howto">
+    <h2>HOW THE HEIST WORKS</h2>
+    <ol>
+      <li><b>One letter only.</b> Each new word must differ from the last by exactly one letter — COLD → CORD → CARD → WARD → WARM.</li>
+      <li><b>Real words only.</b> Every step must be in the built-in heist dictionary. Same length, no repeats.</li>
+      <li><b>Beat par, beat the clock.</b> Fewer moves and more time left mean a bigger score. Move fast to build your combo multiplier.</li>
+      <li><b>Daily Heist</b> is the same route for everyone today. Quick Heist deals a new route any time.</li>
+    </ol>
+    <p class="tip">Tiles glow gold where your word already matches the target. The pips under the ladder show how close you are.</p>
+    <div id="pips" aria-label="Letters matching the target"></div>
+  </aside>
+
+  <div id="win" hidden>
+    <div class="win-card">
+      <h2>🏆 HEIST COMPLETE!</h2>
+      <p id="winText"></p>
+      <div id="winStats"></div>
+      <button id="againBtn" type="button">Next heist →</button>
+      <button id="copyBtn" type="button">Copy result</button>
+    </div>
+  </div>
+</main>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
