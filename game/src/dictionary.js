@@ -41,9 +41,9 @@ fill film find fine fire firm fish fist fits five flag flat flaw flea fled flee 
 flip floe flop flow flue foam foil fold folk fond font food fool foot ford fore fork form
 fort foul four fowl free fret frog from fuel full fume fund funk furl fury fuse fuss gain
 gala gale gall game gang gape garb gasp gate gave gaze gear gene germ gift gild gill girl
-gist give glad glam glee glen glib glow glue goal goat goes gold golf gone good gore gown
+gist give glad glam glee glen glib glow glue goad goal goat goes gold golf gone good gore gown
 grab gram gray grid grim grin grip grit grow grub gust guys hack hail hair hale half hall
-halo halt hand hang hard harm harp hash hate hats haul have hawk haze head heal heap hear
+halo halt hand hang hard hare harm harp hash hate hats haul have hawk haze head heal heap hear
 heat heel held hell helm help herb herd here hero hers hide high hill hint hips hire hiss
 hits hive hoax hold hole holy home hone hood hoof hook hoop hope horn hose host hour howl
 huge hull hunt hurt hush husk hymn icon idea idle idol inch info into iron isle item jade
